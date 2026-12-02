@@ -26,7 +26,7 @@ variable "JRE_NOBLE_IMAGE" {
 }
 
 variable "JDK_NOBLE_IMAGE" {
-  default = "eclipse-temurin:21.0.13.1_2-jdk-noble@sha256:ebc309f37978067412a3c572b0c1ecc9f9ac265ca995013bcbda64d115295600"
+  default = "eclipse-temurin:21.0.13.1_2-jdk-noble@sha256:a6f73619f3c753f282c0c407c5b9b97ca0885745153883fe9aa3aa1c0ee5b22b"
 }
 
 variable "JRE_ALPINE_IMAGE" {
